@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabbir Hossain Sarker</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#020617;color:#e5e7eb;overflow-x:hidden}
+
+    section{padding:120px 20px;max-width:1200px;margin:auto}
+    h2{font-size:2.5rem;text-align:center;margin-bottom:60px}
+
+    /* HERO PARALLAX */
+    header{height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+    header video{position:absolute;width:120%;height:120%;object-fit:cover;filter:brightness(.35);transform:translateY(0);transition:transform .2s linear}
+    .hero{position:relative;z-index:2}
+
+    .intro-text{
+      font-family:'Great Vibes', cursive;
+      font-size:4rem; /* Increased size for premium look */
+      color:#f59e0b;
+      margin-bottom:10px;
+      letter-spacing:1px;
+    }
+
+    h1{font-size:3.8rem;font-weight:800;letter-spacing:3px}
+    h1 span{color:#f59e0b}
+    .subtitle{margin-top:15px;color:#cbd5e1}
+
+    /* FADE UP ANIMATION */
+    .reveal{opacity:0;transform:translateY(80px);transition:all .9s cubic-bezier(.2,.65,.3,1)}
+    .reveal.active{opacity:1;transform:translateY(0)}
+
+    /* ABOUT */
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .about img{width:100%;border-radius:20px;box-shadow:0 40px 100px rgba(0,0,0,.9)}
+    .about h2{font-size:3rem;color:#f59e0b;margin-bottom:30px}
+    .about p{font-size:1.3rem; line-height:2; color:#e5e7eb; max-width:700px;}
+
+    /* PORTFOLIO GRID HOVER */
+    .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px}
+    .video{position:relative;border-radius:20px;overflow:hidden;background:#000;transition:.5s}
+    .video iframe{width:100%;height:220px;border:none}
+    .video:hover{transform:scale(1.06) rotate(.5deg);box-shadow:0 30px 80px rgba(0,0,0,.9)}
+
+    .fb-video a{transition:0.3s;}
+    .fb-video a:hover{transform:scale(1.03); box-shadow:0 15px 50px rgba(0,0,0,0.7);}
+
+    /* SERVICES CARDS */
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+    .card{background:linear-gradient(145deg,#020617,#0f172a);padding:35px;border-radius:24px;text-align:center;border:1px solid #1e293b;transition:.4s}
+    .card:hover{transform:translateY(-12px) scale(1.03);border-color:#f59e0b;box-shadow:0 25px 70px rgba(0,0,0,.9)}
+
+    /* CLIENTS SECTION */
+    #clients h2{margin-bottom:50px; color:#f59e0b;}
+    #clients div{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:40px; justify-items:center; align-items:center;}
+    #clients a{display:block; overflow:hidden; border-radius:16px; transition:0.3s;}
+    #clients a:hover img{transform:scale(1.1); transition:0.3s;}
+    #clients img{width:100%; max-width:150px; height:auto; object-fit:cover;}
+
+    /* FOOTER & SOCIAL BUTTONS */
+    footer{text-align:center;padding:60px;background:#000;color:#64748b; position:relative}
+    .social-buttons a{
+      display:inline-block; 
+      margin:10px; 
+      padding:12px 25px; 
+      background:#1877f2; 
+      color:white; 
+      border-radius:8px; 
+      text-decoration:none; 
+      font-weight:600; 
+      transition:0.3s;
+    }
+    .social-buttons a:hover{
+      transform:scale(1.05);
+      box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    @media(max-width:900px){
+      .about{grid-template-columns:1fr}
+      h1{font-size:2.4rem}
+      .intro-text{font-size:3rem} /* responsive smaller size */
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <video autoplay muted loop playsinline id="bgVideo">
+    <source src="https://cdn.coverr.co/videos/coverr-editor-working-1560/1080p.mp4" type="video/mp4">
+  </video>
+  <div class="hero">
+    <div class="intro-text">Hi, I am</div>
+    <h1><span>Sabbir Hossain Sarker</span></h1>
+    <div class="subtitle">Cinematic Video Editor</div>
+  </div>
+</header>
+
+<!-- About Me Section -->
+<section class="about reveal">
+  <img src="C:\Users\SabbirSaymaSabit\Downloads\github Repository\WhatsApp Image 2025-09-14 at 14.22.29_33c7b8d0.jpg">
+  <div>
+    <h2>About Me</h2>
+    <p>
+      I am a passionate video editor specializing in transforming raw footage into cinematic stories. From color grading to creating engaging shorts and reels, I focus on crafting visuals that captivate and leave a lasting impression. My goal is to bring every frame to life with precision and creativity.
+    </p>
+  </div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="reveal">
+  <h2>Featured Work</h2>
+  <div class="videos">
+    <a class="video" href="https://youtu.be/Qfe7vbH1hAk" target="_blank">
+      <img src="https://img.youtube.com/vi/Qfe7vbH1hAk/hqdefault.jpg" style="width:100%;height:220px;object-fit:cover;border:none;">
+    </a>
+    <a class="video" href="https://youtu.be/ZmIrfUXmzxc" target="_blank">
+      <img src="https://img.youtube.com/vi/ZmIrfUXmzxc/hqdefault.jpg" style="width:100%;height:220px;object-fit:cover;border:none;">
+    </a>
+    <a class="video" href="https://youtu.be/YXKXV3RDg1A" target="_blank">
+      <img src="https://img.youtube.com/vi/YXKXV3RDg1A/hqdefault.jpg" style="width:100%;height:220px;object-fit:cover;border:none;">
+    </a>
+  </div>
+
+  <div class="fb-video reveal" style="margin-top:40px; text-align:center;">
+    <a href="https://www.facebook.com/share/p/1aNXWwotGg/" target="_blank" style="display:inline-block; border-radius:20px; overflow:hidden; width:100%; max-width:700px; box-shadow:0 15px 40px rgba(0,0,0,0.7);">
+      <img src="C:\Users\SabbirSaymaSabit\Downloads\github Repository\Screenshot 2026-03-22 004754.png" style="width:100%; height:auto; object-fit:cover; display:block;">
+    </a>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="reveal">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card"><h3>YouTube Editing</h3></div>
+    <div class="card"><h3>Cinematic Films</h3></div>
+    <div class="card"><h3>Reels / Shorts</h3></div>
+    <div class="card"><h3>Color Grading</h3></div>
+  </div>
+</section>
+
+<!-- Clients Section -->
+<section class="reveal" id="clients" style="padding:80px 20px; background:#0f172a;">
+  <h2>My Clients</h2>
+  <div>
+    <a href="#"><img src="C:\Users\SabbirSaymaSabit\Downloads\github Repository\624564872_122113033743163743_8048663027801765240_n.jpg"></a>
+    <a href="#"><img src="C:\Users\SabbirSaymaSabit\Downloads\github Repository\472617595_122093360630729964_5930324487758626947_n.jpg"></a>
+    <a href="#"><img src="C:\Users\SabbirSaymaSabit\Downloads\github Repository\649057462_122106376719277274_5981676363176819135_n.jpg"></a>
+    <a href="#"><img src="C:\Users\SabbirSaymaSabit\Downloads\github Repository\channels4_profile.jpg"></a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="reveal">
+  © 2026 Sabbir Hossain Sarker — Cinematic Portfolio
+  <div class="social-buttons">
+    <a href="https://www.facebook.com/profile.php?id=61582287133198" target="_blank">Facebook Page</a>
+    <a href="https://www.facebook.com/profile.php?id=61581043765164" target="_blank">Facebook Profile</a>
+  </div>
+</footer>
+
+<script>
+  /* SCROLL REVEAL */
+  const reveals = document.querySelectorAll('.reveal');
+  function handleReveal(){
+    const trigger = window.innerHeight * 0.85;
+    reveals.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if(top < trigger) el.classList.add('active');
+      else el.classList.remove('active');
+    });
+  }
+  window.addEventListener('scroll', handleReveal);
+  window.addEventListener('load', handleReveal);
+
+  /* PARALLAX VIDEO */
+  const video = document.getElementById('bgVideo');
+  window.addEventListener('scroll', () => {
+    video.style.transform = `translateY(${window.scrollY * 0.3}px)`;
+  });
+</script>
+
+</body>
+</html>
